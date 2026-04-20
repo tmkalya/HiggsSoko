@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="30dp"
+    android:orientation="vertical"
+    android:background="@color/black"
+    tools:context=".SignupActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📲SignupActivity"
+        android:background="@drawable/shape"
+        android:textSize="30sp"
+        android:textAlignment="center"
+        android:textColor="#0CF416"
+        android:fontFamily="cursive"/>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        app:cardCornerRadius="10dp"
+        app:cardElevation="10dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="10dp">
+
+<!--            username goes here -->
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="👤Enter Username"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/editshape"
+                android:id="@+id/username"/>
+
+<!--            email goes here -->
+                <EditText
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="✉️Enter Email"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/editshape"
+                    android:id="@+id/email"
+                    android:inputType="textEmailAddress"/>
+
+
+<!--                phone goes here -->
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="📴Enter Phone"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/editshape"
+                android:id="@+id/phone"
+                android:inputType="phone"/>
+
+<!--            password goes here -->
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="🔑Enter Password"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/editshape"
+                android:id="@+id/password"
+                android:inputType="textPassword"/>
+
+<!--            button goes here -->
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📱Signup"
+                android:layout_marginTop="10dp"
+                android:id="@+id/signup"
+                android:backgroundTint="#5E35B1"/>
+
+<!--            link to navigate to sign in -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Already have an account?Signin"
+                android:textAlignment="center"
+                android:textColor="@color/black"
+                android:id="@+id/gotosignin"
+                android:layout_marginTop="10dp"/>
+
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+<!--footer goes here -->
+<include layout="@layout/footer"/>
+
+</LinearLayout>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/black"
+    tools:context=".MainActivity">
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Throttle🏍️Rush"
+        android:background="@drawable/shape1"
+        android:textSize="40sp"
+        android:textColor="#0428FD"
+        android:textAlignment="center"
+        android:textStyle="italic"
+        android:fontFamily="cursive"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="2">
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Signup🔒"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:textSize="20dp"
+            android:backgroundTint="#1BAF22"
+            android:id="@+id/signup"/>
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="20dp"
+            android:text="Signin🔓"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:backgroundTint="#17A91D"
+            android:textSize="22dp"
+            android:id="@+id/sigin"/>
+
+    </LinearLayout>
+
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="About Us"
+        android:id="@+id/about"
+        android:backgroundTint="@color/black"
+        android:textColor="@color/white"
+        android:textSize="30dp"
+        android:textStyle="italic"
+        android:textAlignment="center"
+        android:background="@color/white"
+        android:fontFamily="cursive"/>
+
+
+
+
+<!--    search goes here -->
+<EditText
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="🔍Search🔬Products..."
+    android:background="@drawable/editshape"
+    android:layout_marginTop="10dp"/>
+
+<!--    progress bar goes here -->
+    <ProgressBar
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/progressbar"/>
+
+<!--    recycler view goes here -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/recyclerview"
+        tools:listitem="@layout/single_item"/>
+
+</LinearLayout>
